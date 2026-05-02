@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ShopX</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <!--NAVBAR-->
+            <nav class="navbar">
+                <div class="logo">🛍️ShopX</div>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+        </ul>
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+            </nav>
+            <!--HERO-->
+            <section class="hero">
+                <h1>Welcome to ShopX</h1>
+                <p>Best Products. Best Prices. Just for You.</p>
+                <a href="products.html" class="btn">🛒Shop Now</a>
+            </section>
+            <!--FEATURES-->
+            <section class="features">
+                <div>🚚Free Shipping</div>
+                <div>🔒 Secure Payment</div>
+                <div>↩️Easy Returns</div>
+                <div>📞24/7 Support</div>
+            </section>
+            <!--PRODUCTS PREVIEW-->
+            <section class="products">
+                <h2>featured Products</h2>
+                <div class="grid">
+
+                    <div class="card">
+                        <img src="shoes.jpg" width="250" >
+                        <h3>Shoes</h3>
+                        <p>₹1299</p>
+                        <button onclick="addToCart('Shoes',1299)">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <img src="watch.jpg" width="165" >
+                        <h3>Watch</h3>
+                        <p>₹1499</p>
+                        <button onclick="addToCart('Watch',1499)">Add to Cart</button>
+                    </div>
+                    <div class="card">
+                        <img src="bag.jpg" width="154">
+                        <h3>Bag</h3>
+                        <p>₹1399</p>
+                        <button onclick="addToCart('Bag',1399)">Add to Cart</button>
+                    </div>
+            </section>
+
+        <footer>
+            <p>&copy; 2026 ShopX.All rights reserved</p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
